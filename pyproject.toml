@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automatic-video-censorship"
+version = "0.1.0"
+description = "Bilingual (Turkish/English) real-time audio censorship and mouth-blurring pipeline powered by faster-whisper and MediaPipe FaceLandmarker."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper>=1.1.0",
+    "mediapipe>=0.10.14",
+    "opencv-python-headless>=4.9.0",
+    "numpy>=1.26.0",
+    "scipy>=1.12.0",
+    "rapidfuzz>=3.6.0",
+    "gradio>=4.44.0",
+    "huggingface-hub>=0.24.0",
+    "matplotlib>=3.8.0",
+    "fpdf2>=2.7.9",
+    "nvidia-cublas-cu12; sys_platform == 'win32'",
+    "nvidia-cudnn-cu12>=9.0,<10.0; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pypdf>=4.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

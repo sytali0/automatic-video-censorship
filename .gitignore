@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+models/
+outputs/
+*.mp4
+*.wav
+*.tmp
+.DS_Store
